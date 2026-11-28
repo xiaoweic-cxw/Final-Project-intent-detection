@@ -1,0 +1,6 @@
+model,n_test,accuracy,ci_low,ci_high,macro_f1
+tfidf,3080,0.891,0.88,0.902,0.891
+lstm,3080,0.804,0.79,0.817,0.804
+distilbert,3080,0.929,0.919,0.937,0.929
+llm_zero_shot,770,0.53,0.492,0.566,0.509
+llm_few_shot,770,0.643,0.609,0.675,0.632

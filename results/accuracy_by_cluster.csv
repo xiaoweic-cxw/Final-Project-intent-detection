@@ -1,0 +1,6 @@
+cluster,tfidf,lstm,distilbert,llm_zero_shot,llm_few_shot
+Exchange rate,0.812,0.825,0.912,0.35,0.35
+Identity verification,0.817,0.792,0.892,0.333,0.367
+Other 66 intents,0.905,0.808,0.939,0.555,0.676
+Top-up status,0.817,0.742,0.883,0.367,0.567
+Transfer status,0.775,0.767,0.8,0.467,0.467
