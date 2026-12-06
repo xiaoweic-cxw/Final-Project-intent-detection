@@ -1,0 +1,11 @@
+intent_a,intent_b,tfidf_errors,fixed_by_distilbert
+verify_my_identity,why_verify_identity,9,4
+top_up_failed,top_up_reverted,7,4
+card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,6,5
+card_acceptance,card_not_working,6,4
+get_physical_card,pin_blocked,6,3
+balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,6,1
+unable_to_verify_identity,verify_my_identity,6,4
+balance_not_updated_after_bank_transfer,pending_transfer,6,0
+pending_top_up,top_up_failed,5,4
+atm_support,card_acceptance,5,5

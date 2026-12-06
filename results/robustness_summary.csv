@@ -1,0 +1,13 @@
+model,condition,mean,std,drop_vs_clean
+distilbert,clean,0.923,,0.0
+distilbert,shuffle,0.876,0.004,-0.048
+distilbert,typo_10,0.875,0.003,-0.048
+distilbert,typo_30,0.768,0.003,-0.155
+tfidf,clean,0.891,,0.0
+tfidf,shuffle,0.848,0.004,-0.043
+tfidf,typo_10,0.856,0.003,-0.034
+tfidf,typo_30,0.772,0.002,-0.118
+tfidf_unigram,clean,0.901,,0.0
+tfidf_unigram,shuffle,0.901,0.0,-0.0
+tfidf_unigram,typo_10,0.858,0.004,-0.042
+tfidf_unigram,typo_30,0.761,0.006,-0.139
